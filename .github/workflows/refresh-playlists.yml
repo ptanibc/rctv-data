@@ -21,6 +21,8 @@ jobs:
           python-version: "3.12"
       - name: Generate India-only playlists
         run: python3 scripts/gen_iptv_static.py --ci
+      - name: Regenerate jiotv.json (sflex redirector URLs + inline clearkeys)
+        run: python3 scripts/gen_jiotv_json.py --ci
       - name: Commit if changed
         run: |
           git config user.name "rgtv-bot"
