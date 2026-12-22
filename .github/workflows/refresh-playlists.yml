@@ -1,0 +1,34 @@
+name: refresh-playlists
+
+# RC TV IPTV ke 4 static India-only playlists ko har 6h refresh karta hai.
+# Source: sflex.fun (jiotvplus ko StreamFlex UA chahiye — script khud handle karta hai).
+# Change hone par hi commit hota hai; fetch fail ho to purana file safe rehta hai.
+on:
+  schedule:
+    - cron: "0 1,7,13,19 * * *"   # UTC 01/07/13/19 = IST 06:30/12:30/18:30/00:30
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate India-only playlists
+        run: python3 scripts/gen_iptv_static.py --ci
+      - name: Commit if changed
+        run: |
+          git config user.name "rgtv-bot"
+          git config user.email "bot@rgtv.local"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes — skip commit"
+          else
+            git commit -m "playlist refresh [skip ci]"
+            git push
+          fi
