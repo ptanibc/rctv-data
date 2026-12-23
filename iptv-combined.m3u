@@ -1,6 +1,6 @@
 #EXTM3U
 # RC TV — COMBINED IPTV (v2.48 sources) — ek hi file, saare sources
-# Generated: 2026-12-23 10:01 UTC
+# Generated: 2026-12-23 10:03 UTC
 # Test tip: player me GROUP se filter karo — har group = ek source link.
 # WARNING: 02-eliteyash / 04-sony1 / 05-sony2 ke URLs me 3-6h wale tokens hote hain;
 #          agar ye groups dead dikhe to token expiry hai — hosted link (auto-refresh 6h) use karo:
@@ -11277,13 +11277,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-id="5O4L9YMS" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="02-HDSTREAM-eliteyash | LIVE SPORTS | STREAMX",Sky Sports F1
+#EXTINF:-1 tvg-id="IH2OAPRE" tvg-name="Sky Sports F1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Sky_Sports_F1_logo_2020.svg/1280px-Sky_Sports_F1_logo_2020.svg.png" group-title="02-HDSTREAM-eliteyash | LIVE SPORTS | STREAMX",Sky Sports F1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
-#EXTINF:-1 tvg-id="9TXMM2DM" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="02-HDSTREAM-eliteyash | LIVE SPORTS | STREAMX",TSN
+#EXTINF:-1 tvg-id="RFZHVOYZ" tvg-name="TSN" tvg-logo="https://cdn.prod.website-files.com/5d655866b2055c7cbb5d79a1/5d7a6396e5f68d18117c7c14_tsnarticle88_1.jpg" group-title="02-HDSTREAM-eliteyash | LIVE SPORTS | STREAMX",TSN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
