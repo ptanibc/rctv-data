@@ -23,6 +23,8 @@ jobs:
         run: python3 scripts/gen_iptv_static.py --ci
       - name: Regenerate jiotv.json (sflex redirector URLs + inline clearkeys)
         run: python3 scripts/gen_jiotv_json.py --ci
+      - name: Generate combined single M3U (3rd-party players — 8 sources merge, <3 source = fail-safe)
+        run: python3 scripts/gen_combined_m3u.py iptv-combined.m3u
       - name: Commit if changed
         run: |
           git config user.name "rgtv-bot"
