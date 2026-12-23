@@ -20,8 +20,6 @@ from collections import Counter
 SOURCES = {
     "jiotvplus": "https://sflex.fun/Sflex-Jio/ZioTvPlus.php",
     "airtel": "https://sflex.fun/Artl-Digital/playlist.php",
-    "vzy": "https://sflex.fun/SFlex-Vzy/playlist.php",
-    "starshare": "https://sflex.fun/SFlex-StarShare/playlist.php",
 }
 UA_GENERIC = "Mozilla/5.0 (Linux; Android 9; Mi TV) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36"
 UA_STREAMFLEX = "Mozilla/5.0 (StreamFlex0719; U; Linux; C)"
