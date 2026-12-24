@@ -28,7 +28,7 @@ CTX.verify_mode = ssl.CERT_NONE
 SOURCES = [
     ("01-HDSTREAM-allino2", "https://allinonereborn2.online/jiotv-m3u/jtv3889.m3u8"),
     ("02-HDSTREAM-eliteyash", "https://eliteyashm3u.mehengipadegi.workers.dev/"),
-    ("03-HDSTREAM-mxplayer", "https://playlist-by-xfireflix.pages.dev/India/mxplayer"),
+    ("03-HDSTREAM-ppx-jiotv", "https://premiumplugx.live/jiotv/playlist.php"),
     ("04-HDSTREAM-sony1", "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/main/sony.m3u"),
     ("05-HDSTREAM-sony2", "https://premiumplugx.com/sony2/playlist.php?m3u"),
     ("06-SFLEX-jiotvplus", "https://raw.githubusercontent.com/ptanibc/rctv-data/main/jiotvplus-india.m3u"),
