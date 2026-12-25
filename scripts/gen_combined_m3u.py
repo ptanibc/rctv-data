@@ -34,6 +34,9 @@ SOURCES = [
     ("06-SFLEX-jiotvplus", "https://raw.githubusercontent.com/ptanibc/rctv-data/main/jiotvplus-india.m3u"),
     ("07-SFLEX-airtel", "https://raw.githubusercontent.com/ptanibc/rctv-data/main/airtel-india.m3u"),
     ("08-IPTVORG-india", "https://raw.githubusercontent.com/ptanibc/rctv-data/main/iptvorg-india.m3u"),
+    ("09-PPX-jiotv-proxy", "https://premiumplugx.net"),
+    ("10-PPX-stb-live", "https://premiumplugx.live/stb/playlist.php"),
+    ("11-PPX-stb-proxy", "https://stb.premiumplugx.net/"),
 ]
 
 HDR_LINES = ("#EXTVLCOPT", "#KODIPROP", "#EXTHTTP", "#EXTGRP")
