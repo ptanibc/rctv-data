@@ -44,13 +44,25 @@ EXTINF_RE = re.compile(r'^#EXTINF[:-]?(\d*)\s*(.*),(.*)$')
 
 
 def fetch(url):
-    req = urllib.request.Request(url)
-    req.add_header("User-Agent", UA)
-    with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
-        b = r.read(3000000)
-        if r.headers.get("Content-Encoding") == "gzip":
-            b = gzip.GzipFile(fileobj=io.BytesIO(b)).read()
-        return b.decode("utf-8", "replace")
+    import time
+    last = None
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url)
+            req.add_header("User-Agent", UA)
+            with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
+                b = r.read(3000000)
+                if r.headers.get("Content-Encoding") == "gzip":
+                    b = gzip.GzipFile(fileobj=io.BytesIO(b)).read()
+                return b.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code in (503, 429):
+                print(f"  [retry {attempt+1}] {url.split('/')[2]}: HTTP {e.code} — 20s wait", flush=True)
+                time.sleep(20)
+                continue
+            raise
+    raise last
 
 
 def parse(text, tag):
